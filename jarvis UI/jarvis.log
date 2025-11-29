@@ -1,0 +1,19 @@
+2025-11-29 14:49:37,041 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'd:\\jarvis UI\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-29 14:49:37,042 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'd:\jarvis UI\.venv\Lib\site-packages\comtypes\gen'
+2025-11-29 14:49:37,256 - __main__ - WARNING - VoiceProfileManager not available: No module named 'numpy'
+2025-11-29 14:49:37,258 - __main__ - INFO - Voice set to Microsoft Zira Desktop - English (United States)
+2025-11-29 14:49:56,643 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'd:\\jarvis UI\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-29 14:49:56,650 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'd:\jarvis UI\.venv\Lib\site-packages\comtypes\gen'
+2025-11-29 14:49:56,747 - __main__ - WARNING - VoiceProfileManager not available: No module named 'numpy'
+2025-11-29 14:49:56,749 - __main__ - INFO - Voice set to Microsoft Zira Desktop - English (United States)
+2025-11-29 17:22:03,227 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'd:\\jarvis UI\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-29 17:22:03,227 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'd:\jarvis UI\.venv\Lib\site-packages\comtypes\gen'
+2025-11-29 17:22:03,364 - __main__ - WARNING - VoiceProfileManager not available: No module named 'numpy'
+2025-11-29 17:22:03,365 - __main__ - INFO - Voice set to Microsoft Zira Desktop - English (United States)
+2025-11-29 17:24:24,876 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\ANISH\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-29 17:24:24,877 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\ANISH\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2025-11-29 17:24:25,005 - __main__ - INFO - Voice set to Microsoft Zira Desktop - English (United States)
+2025-11-29 17:39:31,514 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\ANISH\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-29 17:39:31,514 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\ANISH\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2025-11-29 17:39:31,645 - __main__ - INFO - Voice set to Microsoft Zira Desktop - English (United States)
+2025-11-29 17:39:36,422 - __main__ - INFO - JARVIS 2.1.0 started successfully
